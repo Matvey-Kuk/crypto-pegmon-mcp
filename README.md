@@ -10,6 +10,8 @@ An MCP server that tracks stablecoin peg integrity across multiple blockchains, 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/kukapay/crypto-pegmon-mcp)](https://archestra.ai/mcp-catalog/kukapay__crypto-pegmon-mcp)
+
 ## Features
 
 - **Stability Reports**: Generate detailed reports assessing stablecoin peg stability, including maximum deviation and status (Stable, Moderately Stable, Unstable).
